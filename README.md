@@ -1,4 +1,4 @@
-# ml overfitting hyperparameter tuning (Task 3)
+# ML Overfitting Hyperparameter Tuning (Task 3)
 
 ## Project Overview
 
